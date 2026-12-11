@@ -9,7 +9,7 @@ Made by [Alexein Ltd](https://www.alexein.co.uk), membership AI and security for
 When you ask Claude for help with membership work, the skill makes sure Claude:
 
 - **writes in UK membership language**: subscriptions, grades, lapsed members, trustees and Direct Debit, never "dues" or "chapters"
-- **protects member data**: it spots names, emails, health details and other personal data in what you share, suggests anonymising it, and keeps it out of the files it produces
+- **protects member data**: it spots names, emails, health details and other personal data in what you share, suggests pseudonymising it and checks the AI plan is right for member data, and keeps it out of the files it produces
 - **uses standard definitions** for renewal rate, lapse rate and first-year retention, and says which one it used
 - **shows its working**, and ends with a "Check these before you share" list
 - **writes renewal reminder emails** as a gentle five-step sequence, with [merge fields] in square brackets and one clear action per email
