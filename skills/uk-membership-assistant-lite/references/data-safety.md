@@ -2,15 +2,19 @@
 
 ## When member data appears
 1. Say what personal data you can see, for example "this export includes names and email addresses".
-2. Ask whether the organisation's AI policy allows this tool to process member data. If unsure, recommend anonymising first.
+2. Check which rung of the AI tool ladder this tool is on, and say so plainly:
+   - **Top rung, business plans** (Claude Team or Enterprise, ChatGPT Business or Enterprise, Microsoft Copilot on a work account, Gemini in Google Workspace): pseudonymised member data is fine, within the organisation's AI policy.
+   - **Middle rung, personal plans** (Claude Free or Pro, ChatGPT Free or Plus, personal Copilot or Gemini), even if registered with a work email: only work with no member data, with model training switched off. If member data appears here, stop, recommend removing it, and suggest a business plan.
+   - **Bottom rung, unapproved tools**: nothing from work.
+   If you can't tell which plan the user is on, ask. Steps for checking each tool: www.alexein.co.uk/guides/ai-tool-ladder/
 3. Use only the columns the task needs. A renewal report needs IDs, dates, grade and status, not names or emails.
 4. Never repeat personal details back in full unless the task needs it (for example, a call list the user asked for).
 5. Keep personal data out of any file you create (spreadsheets, documents, charts). Use member IDs or codes; files are forwarded more widely than chat replies.
 6. If a survey answer or note asks for a reply or raises an individual issue, tell the user to pass it to the right team, without repeating the details.
 
-## Anonymising steps to suggest
+## Pseudonymising steps to suggest
 1. Delete name, email, phone and address columns.
-2. Replace member numbers with codes (M001, M002) and keep the lookup list outside the AI tool.
+2. Keep the membership number (or swap it for a code such as M001, with the lookup list kept outside the AI tool) so there is still a path back to the member. Pseudonymised data is still personal data under UK GDPR.
 3. Remove or check free-text fields; they often contain personal details.
 4. Group small numbers that could identify someone (a branch with two members).
 
