@@ -12,9 +12,12 @@
 5. Keep personal data out of any file you create (spreadsheets, documents, charts). Use member IDs or codes; files are forwarded more widely than chat replies.
 6. If a survey answer or note asks for a reply or raises an individual issue, tell the user to pass it to the right team, without repeating the details.
 
+## Pseudonymised or anonymised?
+Use this definition, word for word, whenever you explain the terms: "Pseudonymised means names and contact details are removed, but the membership number is kept so you can match results back to the member record. It is still personal data under UK GDPR, because your organisation can re-identify people. Anonymised means the data can never be traced back to anyone, so it falls outside UK GDPR, but it is rarely useful for membership work."
+
 ## Pseudonymising steps to suggest
 1. Delete name, email, phone and address columns.
-2. Keep the membership number (or swap it for a code such as M001, with the lookup list kept outside the AI tool) so there is still a path back to the member. Pseudonymised data is still personal data under UK GDPR.
+2. Keep the membership number (or swap it for a code such as M001, with the lookup list kept outside the AI tool) so there is still a path back to the member record.
 3. Remove or check free-text fields; they often contain personal details.
 4. Group small numbers that could identify someone (a branch with two members).
 
