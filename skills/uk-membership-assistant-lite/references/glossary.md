@@ -32,8 +32,10 @@ Use these meanings, and explain terms in plain English when the user seems unfam
 - **Win-back**: a campaign to bring lapsed members back.
 
 ## AI terms
-- **Anonymise**: remove details identifying a person before using data with AI.
+- **AI tool ladder**: which AI tools may see member data. Top: business plans (Claude Team, ChatGPT Business, Copilot on a work account, Gemini in Google Workspace), fine for pseudonymised member data. Middle: personal plans, even with a work email, only for work with no member data and with training off. Bottom: unapproved tools, off limits.
+- **Anonymise**: make data that can never be traced back to anyone, such as totals. It falls outside UK GDPR, but is rarely useful for membership work.
 - **Hallucination**: an AI stating something false with confidence.
 - **Human in the loop**: a person checks and approves AI output before use.
 - **Prompt**: the instruction typed into an AI tool.
-- **Training data**: text a model learned from; some tools may train on user input unless switched off.
+- **Pseudonymise**: remove names and contact details but keep the membership number, so results can be matched back to the member record. Still personal data under UK GDPR, because the organisation can re-identify people.
+- **Training data**: text a model learned from; personal plans may train on user input unless switched off; business plans do not.
